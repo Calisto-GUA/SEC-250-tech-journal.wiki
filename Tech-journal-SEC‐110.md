@@ -1,0 +1,1 @@
+this is where i put the tech journaly things to journal about
